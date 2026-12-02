@@ -312,7 +312,7 @@ function TracingBeamItem({ exp }: { exp: Experience }) {
             <div className="w-12 h-12 flex-shrink-0 bg-transparent relative">
               <Image
                 src={exp.logo}
-                alt={`${exp.company} logo`}
+                alt=""
                 fill
                 sizes="48px"
                 className="object-contain"
@@ -330,6 +330,9 @@ function TracingBeamItem({ exp }: { exp: Experience }) {
             {(!exp.subRole && !exp.subRole2) && <div className="mb-1" />}
 
             <h4 className="text-sm text-neutral-200 uppercase tracking-widest mt-2 leading-relaxed">{exp.company}</h4>
+            {exp.location && (
+              <p className="mt-1 text-sm text-neutral-400">{exp.location}</p>
+            )}
             {exp.subCompany && (
               <h4 className="text-sm text-neutral-200 uppercase tracking-widest leading-relaxed mt-1">{exp.subCompany}</h4>
             )}

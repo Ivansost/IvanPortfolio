@@ -5,6 +5,7 @@ export interface Experience {
   subRole?: string;
   subRole2?: string;
   years: string;
+  location?: string;
   logo?: string;
   minimizedInfo: string;
   maximizedInfo: string;
@@ -37,44 +38,55 @@ export const PORTFOLIO_DATA = {
   ],
   experience: [
     {
-      company: "Bank of Montreal (BMO)",
-      role: "Tech Research Intern",
-      years: "Sep 2026 - Present",
-      logo: "/bmo.png",
-      minimizedInfo: "Incoming Fall 2026.",
+      company: "TD Bank",
+      role: "AI2 Business Intelligence Intern",
+      years: "Jan 2027 - Apr 2027",
+      location: "Toronto, Ontario",
+      logo: "/td.png",
+      minimizedInfo: "Incoming Winter 2027 in the Analytics, Insights & Artificial Intelligence (AI2) group.",
       maximizedInfo: ""
     },
     {
-      company: "Bank of Montreal (BMO)",
-      role: "Anti-Money Laundering Investigator Intern",
-      years: "May 2026 - Aug 2026",
+      company: "Bank of Montreal",
+      role: "Technology Research Intern",
+      years: "Sep 2026 - Dec 2026",
+      location: "Toronto, Ontario",
       logo: "/bmo.png",
-      minimizedInfo: "Analyzed client and transaction data to support AML, fraud, and financial crime investigations through risk-based reviews and case documentation.",
-      maximizedInfo: "• Analyzed client and transaction data to identify AML, fraud, and financial crime risk indicators\n• Reviewed high-volume transaction patterns and alerts to support AML case investigations\n• Produced case narratives documenting investigation findings, supporting evidence, and risk factors\n• Conducted enhanced due diligence reviews using a risk-based investigative approach\n• Maintained data integrity across case files in line with AML procedures and compliance standards"
+      minimizedInfo: "Built research automation in Python and developed features for BMO’s IdeaVerse platform.",
+      maximizedInfo: [
+        "• Cut data retrieval runtime from 10 minutes to 20 seconds using dynamic request batching.",
+        "• Built a Python LLM pipeline to classify 350+ technology articles per week by research priority.",
+        "• Developed React and JavaScript features to support idea submissions and events on BMO’s IdeaVerse platform.",
+        "• Automated Python workflows to score technology impact, adoption maturity, and risk for BMO-wide reporting.",
+      ].join("\n")
     },
     {
-      company: "Helios Technology Solutions Inc.",
+      company: "Bank of Montreal",
+      role: "Anti-Money Laundering Analyst Intern",
+      years: "May 2026 - Aug 2026",
+      location: "Toronto, Ontario",
+      logo: "/bmo.png",
+      minimizedInfo: "Built an AI-assisted reporting workflow and investigated high-volume transaction alerts.",
+      maximizedInfo: [
+        "• Developed an AI-assisted workflow that turns client and transaction data into investigation reports.",
+        "• Reduced investigation time by 85% by automating report generation.",
+        "• Conducted AML investigations involving high-volume transaction alerts and used SQL to identify risk patterns.",
+        "• Piloted the workflow with 20 investigators ahead of a planned team-wide rollout.",
+      ].join("\n")
+    },
+    {
+      company: "Helios Technology Solutions",
       role: "Solutions Engineer Intern",
       years: "May 2025 - Aug 2025",
+      location: "Cambridge, Ontario",
       logo: "/helios.png",
-      minimizedInfo: "Developed a high-performance Python data migration tool and built full-stack Shopify integrations using Remix, deploying scalable solutions to AWS.",
-      maximizedInfo: "• Developed a Python data migration tool processing 300 products/min, 140× faster than competitors\n• Reduced client turnaround time from 15 h to 1 h (approx. 15x) by automating data migration\n• Parsed large datasets using Pandas and optimized GraphQL API queries for high-volume migrations\n• Built and tested full-stack apps with JavaScript, Remix, and Shopify Polaris for app integrations\n• Deployed code on AWS Lambda and RDS, ensuring reliable and scalable performance"
-    },
-    {
-      company: "Conservation Halton",
-      role: "Snowboard Instructor",
-      years: "Dec 2023 - Mar 2024",
-      logo: "/conservation-halton.png",
-      minimizedInfo: "Taught snowboarding and skiing to all age groups, focusing on safety, tailored instruction, and clear communication.",
-      maximizedInfo: "• Taught new snowboarders and skiers of all ages with a focus on proper techniques and safety.\n• Appropriate communication with individuals of all ages\n• Developed problem-solving, leadership and teamwork skills.\n• Tailored instructions to various skill and knowledge levels."
-    },
-    {
-      company: "Users Self Storage and Warehousing",
-      role: "I.T. and Business Associate",
-      years: "Jun 2022 - Sep 2023",
-      logo: "/users-self-storage.png",
-      minimizedInfo: "Designed and maintained IT systems, managed web assets, supported financial tracking, and handled customer-facing storage operations.",
-      maximizedInfo: "• Designed, implemented, and maintained all IT systems from the ground up\n• Developed and managed the company website, ensuring seamless functionality and regular updates\n• Created and maintained financial tracking spreadsheets using Excel and Quickbooks\n• Customer Liaison, including storage unit rentals and inquiries"
+      minimizedInfo: "Built Shopify migration tools in Python and developed and tested Shopify integrations.",
+      maximizedInfo: [
+        "• Built a Python migration tool that processed 300 products per minute, cutting Shopify migrations from 8 hours to 1 hour.",
+        "• Transformed high-volume datasets with Pandas and optimized API queries for Shopify migrations.",
+        "• Deployed migration tools with AWS Lambda and Amazon RDS to improve scalability and reliability.",
+        "• Built and tested Shopify integrations using JavaScript, Remix, and Polaris.",
+      ].join("\n")
     }
   ] as Experience[],
   volunteering: [] as Experience[],
