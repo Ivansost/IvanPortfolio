@@ -87,6 +87,22 @@ export const PORTFOLIO_DATA = {
         "• Deployed migration tools with AWS Lambda and Amazon RDS to improve scalability and reliability.",
         "• Built and tested Shopify integrations using JavaScript, Remix, and Polaris.",
       ].join("\n")
+    },
+    {
+      company: "Conservation Halton",
+      role: "Snowboard Instructor",
+      years: "Dec 2023 - Mar 2024",
+      logo: "/conservation-halton.png",
+      minimizedInfo: "Taught snowboarding and skiing to all age groups, focusing on safety, tailored instruction, and clear communication.",
+      maximizedInfo: "• Taught new snowboarders and skiers of all ages with a focus on proper techniques and safety.\n• Appropriate communication with individuals of all ages\n• Developed problem-solving, leadership and teamwork skills.\n• Tailored instructions to various skill and knowledge levels."
+    },
+    {
+      company: "Users Self Storage and Warehousing",
+      role: "I.T. and Business Associate",
+      years: "Jun 2022 - Sep 2023",
+      logo: "/users-self-storage.png",
+      minimizedInfo: "Designed and maintained IT systems, managed web assets, supported financial tracking, and handled customer-facing storage operations.",
+      maximizedInfo: "• Designed, implemented, and maintained all IT systems from the ground up\n• Developed and managed the company website, ensuring seamless functionality and regular updates\n• Created and maintained financial tracking spreadsheets using Excel and Quickbooks\n• Customer Liaison, including storage unit rentals and inquiries"
     }
   ] as Experience[],
   volunteering: [] as Experience[],
